@@ -1,0 +1,15 @@
+{
+  "provider": "SumoPod via 9Router",
+  "fallback": "Kiro free (9Router auto-fallback)",
+  "token_saver": "RTK ON",
+  "default_worker": "deepseek-v4-pro",
+  "routing": {
+    "router": { "primary": "deepseek-v4-pro", "override": "gemini-3.1-pro-preview" },
+    "architect": { "primary": "gemini-3.1-pro-preview", "backup": "glm-5.1" },
+    "builder": { "primary": "deepseek-v4-pro", "backup": "Kiro free GLM-5/MiniMax" },
+    "qa": { "primary": "qwen3.6-plus", "backup": "qwen3-30b-a3b" },
+    "reviewer": { "primary": "minimax/M2.7", "critical": "claude-sonnet-4-6" },
+    "debug": { "triage": "deepseek-v4-flash", "escalate": "gemini-2.5-pro" },
+    "docs_ops": { "primary": "gemini-2.5-flash", "backup": "kimi-k2-5" }
+  }
+}
